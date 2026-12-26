@@ -3,5 +3,6 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/bundler-updater.yml': []
     '.github/workflows/dependabot-manager.yml': []
     '.github/workflows/verify-actions-lockfile.yml': []
